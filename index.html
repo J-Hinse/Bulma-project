@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NexEd Dagdoelen</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.0.7/js/all.js"></script>
+</head>
+
+<body>
+     <nav class="navbar is-flex is-flex-direction-row is-justify-content-center has-background-danger is-mobile">
+        <div class="navbar-start">
+            <h1 class="title is-size-2 has-text-white navbar-item" style="padding: 10px;">NexEd</h1>
+        </div>
+        <div class="navbar-center">
+            <h1 class="title is-size-2 has-text-white navbar-item" style="padding: 10px;"><a class="has-text-white"
+                    href="https://www.bit-academy.nl/">BIT ACADEMY</a></h1>
+        </div>
+        <div class="navbar-end">
+        <a href="home.html" class="navbar-item is-size-3 has-text-white">Home</a>
+        <a href="index.html" class="navbar-item is-size-3 has-text-warning">Dagdoelen</a>
+        <a href="feedback.html" class="navbar-item is-size-3 has-text-white">Feedback</a>
+        <a href="docent.html">
+            <img class="image is-64x64 is-rounded is-pulled-right" src="karelpng.png" alt="karel"
+                style="border-radius: 100%; position: relative; top: 5px; right: 5px;"></a>
+        </div>
+
+    </nav>
+    <section class="section">
+        <div class="container">
+            <h1 class="title">
+                Dagdoelen
+            </h1>
+            <p class="subtitle">
+                Hier kun je <strong>dagdoelen</strong> zien en bewerken.
+            </p>
+            <br>
+        </div>
+        <div class="container has-background-info box">
+            <table class="table has-background-info">
+                <tr>
+                    <th>Doelen</th>
+                    <th>Deadline</th>
+                    <th>Geaccepteerd door Coach</th>
+                </tr>
+                <tr>
+                    <td>Een website maken met Bulma</td>
+                    <td>17:00</td>
+                    <td>Goedgekeurd</td>
+                </tr>
+                <tr>
+                    <td>HTML/CSS Advanced Afmaken</td>
+                    <td>17:00</td>
+                    <td>In afwachting</td>
+                </tr>
+                <tr>
+                    <td>Extra vroeg naar huis gaan om mijn hond uit te laten</td>
+                    <td>15:00</td>
+                    <td>Afgekeurd</td>
+                </tr>
+                <tr>
+                    <th>Nieuw Dagdoel</th>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><input class="input" type="text" placeholder="Nieuw doel"></td>
+                    <td><input class="input" type="text" placeholder="Deadline"></td>
+                    <td>-</td>
+                </tr>
+            </table>
+            <button class="button is-primary">
+                            Voeg toe
+                        </button>
+                    <a class="button is-light">
+                            Terug
+                        </a>
+        </div>
+    </section>
+</body>
+
+</html>
